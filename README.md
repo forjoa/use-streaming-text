@@ -8,6 +8,15 @@ Streams arrive in uneven chunks: rendering them as they come looks jittery, and 
 and further behind on long answers. `useStreamingText` reveals at a base rate and **speeds up with the backlog**, so the
 text on screen never lags what was received by more than `maxLagMs`; when the stream ends it drains in ~250 ms.
 
+## Install
+
+```bash
+npm i github:forjoa/use-streaming-text
+```
+
+Ships TypeScript sources (`exports` points at `src/index.ts`), which Vite, Next.js, Expo/Metro, tsx and Bun compile
+directly. Try it in the [playground](https://llm-toolkit-playground.vercel.app).
+
 ```tsx
 import { useStreamingText } from "use-streaming-text";
 
